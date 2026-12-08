@@ -8,7 +8,7 @@
 
 ## English
 
-[中文](#中文) · [← Back to DeepSeekHarnessPlugins](../README.md)
+[中文](#中文) · [← Back to DeepSeekHarnessPlugins](https://github.com/YZz-S/DeepSeekHarnessPlugins)
 
 Plug-in vision for text-only LLMs. ModLens converts an image into structured JSON evidence (OCR, layout, semantics) so a text-only model can "see". This fork keeps all upstream behavior and adds:
 
